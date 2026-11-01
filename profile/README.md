@@ -1,6 +1,6 @@
 # Valaciel™
 
-Privacy-first studio — Android tools, browser-local analytics, and long-form fiction.
+Independent software and storytelling, built with privacy in mind.
 
 **Website:** [valaciel.com](https://valaciel.com)
 
@@ -10,8 +10,9 @@ We build software where sensitive processing stays on your phone or in your brow
 
 | Product | Status | Link |
 |---------|--------|------|
-| **Luminary** — AI usage CSV analytics in the browser | Available | [luminary.valaciel.com](https://luminary.valaciel.com) |
-| **Still Falling** — web novel | Available | [stillfalling.valaciel.com](https://stillfalling.valaciel.com) |
+| **Gloam Flare** — browser-local domain traffic auditor for generating VPN split-tunnel, allowlist, and firewall rules | Available | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gloam-flare/) · [GitHub](https://github.com/Valaciel/Gloam-Flare) |
+| **Gloam Timezone** — browser extension for managing and working with multiple time zones | Available | [Chrome Web Store](https://chromewebstore.google.com/detail/gloam-timezone-extension/flfcpgagajdcpaeibnkkhcejffigckog) · [GitHub](https://github.com/Valaciel/Gloam-Timezone-Extension) |
+| **Still Falling** — A serialized supernatural progression fantasy | Available | [Read Online](https://stillfalling.valaciel.com) · [Amazon Kindle](https://www.amazon.com/dp/B0HLXZHGXD) |
 | **Gloam** — on-device receipt OCR & expenses (Android) | In development | — |
 | **Gloam Assets Vault** — local asset records (Android) | In development | — |
 
