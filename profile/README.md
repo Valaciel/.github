@@ -12,7 +12,7 @@ We build software where sensitive processing stays on your phone or in your brow
 |---------|--------|------|
 | **Gloam Flare** — browser-local domain traffic auditor for generating VPN split-tunnel, allowlist, and firewall rules | Available | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/gloam-flare/) · [GitHub](https://github.com/Valaciel/Gloam-Flare) |
 | **Gloam Timezone** — browser extension for managing and working with multiple time zones | Available | [Chrome Web Store](https://chromewebstore.google.com/detail/gloam-timezone-extension/flfcpgagajdcpaeibnkkhcejffigckog) · [GitHub](https://github.com/Valaciel/Gloam-Timezone-Extension) |
-| **Still Falling** — A serialized supernatural progression fantasy | Available | [Read Online](https://stillfalling.valaciel.com) · [Amazon Kindle](https://www.amazon.com/dp/B0HLXZHGXD) |
+| **Still Falling** — A serialized supernatural progression fantasy | Available | [Read Online](https://stillfalling.valaciel.com) · [Google Play Books](https://play.google.com/store/books/series?id=Os17HQAAABBA0M) |
 | **Gloam** — on-device receipt OCR & expenses (Android) | In development | — |
 | **Gloam Assets Vault** — local asset records (Android) | In development | — |
 
